@@ -5,7 +5,7 @@ import FooterQuote from "../components/FooterQuote";
 // This is used to show the camera pics
 const heroImage =
   "https://media.base44.com/images/public/69e89f547154ba3350c8414c/331be5aa7_generated_3c3cb018.png";
-
+// This is my other pics
 const categoryImages = [
   "https://media.base44.com/images/public/69e89f547154ba3350c8414c/a86e66dfa_generated_b06e8f70.png",
   "https://media.base44.com/images/public/69e89f547154ba3350c8414c/14024feb9_generated_be8043d0.png",
